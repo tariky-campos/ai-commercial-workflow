@@ -1,0 +1,41 @@
+{
+    "Comment": "Workflow local de atendimento comercial",
+    "StartAt": "ClassificarMensagem",
+    "States": {
+        "ClassificarMensagem": {
+            "Type": "Task",
+            "Next": "RotearMensagem"
+        },
+        "RotearMensagem": {
+            "Type": "Choice",
+            "Choices": [
+                {
+                    "Variable": "$.categoria",
+                    "StringEquals": "comercial",
+                    "Next": "AtendimentoComercial"
+                },
+                {
+                    "Variable": "$.categoria",
+                    "StringEquals": "tecnico",
+                    "Next": "AtendimentoTecnico"
+                }
+            ],
+            "Default": "AtendimentoGeral"
+        },
+        "AtendimentoComercial": {
+            "Type": "Task",
+            "Next": "Finalizar"
+        },
+        "AtendimentoTecnico": {
+            "Type": "Task",
+            "Next": "Finalizar"
+        },
+        "AtendimentoGeral": {
+            "Type": "Task",
+            "Next": "Finalizar"
+        },
+        "Finalizar": {
+            "Type": "Succeed"
+        }
+    }
+}

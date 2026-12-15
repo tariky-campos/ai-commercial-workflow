@@ -1,0 +1,24 @@
+{
+    "empresa": "Event Solutions",
+    "descricao": "Plataforma demonstrativa de gerenciamento de eventos",
+    "funcionalidades": [
+        "Gerenciamento de inscrições",
+        "Credenciamento de participantes",
+        "Emissão de certificados",
+        "Comunicação com participantes"
+    ],
+    "categorias_atendimento": [
+        "comercial",
+        "tecnico",
+        "geral"
+    ],
+    "informacoes_comerciais": {
+        "precos": "Sob consulta",
+        "orcamento": [
+            "Nome do evento",
+            "Data do evento",
+            "Quantidade de participantes",
+            "Funcionalidades desejadas"
+        ]
+    }
+}
